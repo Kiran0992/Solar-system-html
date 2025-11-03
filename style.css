@@ -1,0 +1,66 @@
+body {
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: white;
+  font-family: Arial;
+}
+
+.solar-system {
+  width: 500px;
+  height: 500px;
+  position: relative;
+}
+
+.sun {
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, yellow, orange, red);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 40px yellow;
+}
+
+/* Orbit Rings */
+.orbit {
+  border: 1px dashed rgba(255,255,255,0.3);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: rotate linear infinite;
+}
+
+/* Planet Styles */
+.planet {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Individual Planets */
+.mercury { background: gray; }
+.venus { background: brown; }
+.earth { background: blue; }
+.mars { background: red; }
+
+/* Orbits & Speeds */
+.mercury-orbit { width: 120px; height: 120px; animation-duration: 3s; }
+.venus-orbit { width: 170px; height: 170px; animation-duration: 5s; }
+.earth-orbit { width: 230px; height: 230px; animation-duration: 8s; }
+.mars-orbit { width: 300px; height: 300px; animation-duration: 10s; }
+
+@keyframes rotate {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
